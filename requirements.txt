@@ -1,0 +1,12 @@
+# Dependensi proyek Steel Plates Fault Classification
+# Instalasi: pip install -r requirements.txt
+
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+tensorflow
+ucimlrepo
+joblib
+openpyxl
